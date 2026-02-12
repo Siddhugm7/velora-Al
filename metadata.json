@@ -1,0 +1,7 @@
+{
+  "name": "Velora AI",
+  "description": "A powerful React-based web application builder that uses OpenRouter AI to generate and preview HTML websites in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
